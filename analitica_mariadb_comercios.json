@@ -1,0 +1,83 @@
+{
+    "base_datos": "MariaDB (ecoruta_mariadb)",
+    "indicador_analitico": "Retorno de Economía Circular y Tráfico Generado hacia Comercios Locales",
+    "tablas_unidas": [
+        "canjes_puntos",
+        "recompensas",
+        "comercios_aliados",
+        "usuarios"
+    ],
+    "justificacion_negocio": "Demuestra con métricas reales el retorno de inversión (ROI) para los comercios del barrio patrocinadores de la plataforma, cuantificando cuántos miembros de la comunidad educativa acuden a consumir gracias al sistema de incentivos sostenibles.",
+    "datos": [
+        {
+            "nombre_comercio": "Desarrollo Barroso S.L.",
+            "categoria": "Cafetería Saludable",
+            "total_cupones_canjeados": 14,
+            "ecopuntos_invertidos": 6200.0,
+            "clientes_unicos_comunidad": 11
+        },
+        {
+            "nombre_comercio": "Banca Privada Clavero S.L.L.",
+            "categoria": "Cafetería Saludable",
+            "total_cupones_canjeados": 12,
+            "ecopuntos_invertidos": 4800.0,
+            "clientes_unicos_comunidad": 12
+        },
+        {
+            "nombre_comercio": "Banca Privada LHW S.Coop.",
+            "categoria": "Taller Bicicletas",
+            "total_cupones_canjeados": 12,
+            "ecopuntos_invertidos": 4750.0,
+            "clientes_unicos_comunidad": 11
+        },
+        {
+            "nombre_comercio": "Instalaciones Montesinos S.A.",
+            "categoria": "Deportes",
+            "total_cupones_canjeados": 12,
+            "ecopuntos_invertidos": 4350.0,
+            "clientes_unicos_comunidad": 12
+        },
+        {
+            "nombre_comercio": "Hnos Perea S.C.P",
+            "categoria": "Cafetería Saludable",
+            "total_cupones_canjeados": 6,
+            "ecopuntos_invertidos": 2400.0,
+            "clientes_unicos_comunidad": 6
+        },
+        {
+            "nombre_comercio": "Transportes Avanzadas S.Com.",
+            "categoria": "Taller Bicicletas",
+            "total_cupones_canjeados": 4,
+            "ecopuntos_invertidos": 1650.0,
+            "clientes_unicos_comunidad": 4
+        },
+        {
+            "nombre_comercio": "Desarrollo XU S.Com.",
+            "categoria": "Alimentación Bio",
+            "total_cupones_canjeados": 5,
+            "ecopuntos_invertidos": 1300.0,
+            "clientes_unicos_comunidad": 4
+        },
+        {
+            "nombre_comercio": "Hermanos Llano S.A.",
+            "categoria": "Cafetería Saludable",
+            "total_cupones_canjeados": 3,
+            "ecopuntos_invertidos": 1200.0,
+            "clientes_unicos_comunidad": 3
+        },
+        {
+            "nombre_comercio": "Despacho Inteligentes S.Com.",
+            "categoria": "Alimentación Bio",
+            "total_cupones_canjeados": 9,
+            "ecopuntos_invertidos": 1050.0,
+            "clientes_unicos_comunidad": 9
+        },
+        {
+            "nombre_comercio": "Promociones Puig S.Com.",
+            "categoria": "Deportes",
+            "total_cupones_canjeados": 3,
+            "ecopuntos_invertidos": 750.0,
+            "clientes_unicos_comunidad": 3
+        }
+    ]
+}

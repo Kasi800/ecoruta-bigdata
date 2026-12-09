@@ -1,0 +1,77 @@
+{
+    "base_datos": "PostgreSQL (ecoruta_postgres)",
+    "indicador_analitico": "Auditoría de Ineficiencia Energética: Aulas con Alto Consumo y Baja Ocupación",
+    "tablas_unidas": [
+        "lecturas_energia",
+        "sensores_iot",
+        "aulas",
+        "departamentos"
+    ],
+    "justificacion_negocio": "Detecta patrones anómalos donde los equipos informáticos o de climatización permanecen encendidos consumiendo más de 6 kWh con menos de 5 personas en el aula. Es clave para reducir la factura eléctrica del instituto mediante apagados automatizados.",
+    "datos": [
+        {
+            "departamento": "Humanidades y Ciencias Sociales",
+            "edificio": "Edificio C",
+            "codigo_aula": "AULA-93E",
+            "alertas_derroche": 3,
+            "consumo_medio_kwh": 13.241,
+            "ocupacion_media_personas": 2.7
+        },
+        {
+            "departamento": "Tecnología Industrial",
+            "edificio": "Taller Norte",
+            "codigo_aula": "AULA-42I",
+            "alertas_derroche": 1,
+            "consumo_medio_kwh": 12.375,
+            "ocupacion_media_personas": 4.0
+        },
+        {
+            "departamento": "Tecnología Industrial",
+            "edificio": "Taller Norte",
+            "codigo_aula": "AULA-40I",
+            "alertas_derroche": 6,
+            "consumo_medio_kwh": 11.542,
+            "ocupacion_media_personas": 1.3
+        },
+        {
+            "departamento": "Tecnología Industrial",
+            "edificio": "Taller Norte",
+            "codigo_aula": "AULA-29A",
+            "alertas_derroche": 1,
+            "consumo_medio_kwh": 11.123,
+            "ocupacion_media_personas": 4.0
+        },
+        {
+            "departamento": "Ciencias Experimentales",
+            "edificio": "Edificio B",
+            "codigo_aula": "AULA-90D",
+            "alertas_derroche": 5,
+            "consumo_medio_kwh": 10.366,
+            "ocupacion_media_personas": 1.8
+        },
+        {
+            "departamento": "Administración y Dirección",
+            "edificio": "Edificio Principal",
+            "codigo_aula": "AULA-53I",
+            "alertas_derroche": 1,
+            "consumo_medio_kwh": 9.053,
+            "ocupacion_media_personas": 3.0
+        },
+        {
+            "departamento": "Informática y Comunicaciones",
+            "edificio": "Edificio A",
+            "codigo_aula": "AULA-33V",
+            "alertas_derroche": 3,
+            "consumo_medio_kwh": 9.017,
+            "ocupacion_media_personas": 1.3
+        },
+        {
+            "departamento": "Humanidades y Ciencias Sociales",
+            "edificio": "Edificio C",
+            "codigo_aula": "AULA-83L",
+            "alertas_derroche": 2,
+            "consumo_medio_kwh": 8.355,
+            "ocupacion_media_personas": 1.0
+        }
+    ]
+}

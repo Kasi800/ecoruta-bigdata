@@ -1,0 +1,6 @@
+FROM mariadb:10.11
+ENV MARIADB_ROOT_PASSWORD=rootpass
+ENV MARIADB_DATABASE=ecoruta_mariadb
+ENV MARIADB_USER=ecoruta_user
+ENV MARIADB_PASSWORD=ecoruta_pass
+EXPOSE 3306

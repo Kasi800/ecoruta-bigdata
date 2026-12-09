@@ -1,0 +1,83 @@
+{
+    "base_datos": "MySQL (ecoruta_mysql)",
+    "indicador_analitico": "Top 10 Corredores de Movilidad Sostenible y Ahorro de CO2 por Barrio y Rol",
+    "tablas_unidas": [
+        "rutas",
+        "zonas_origen",
+        "usuarios",
+        "roles"
+    ],
+    "justificacion_negocio": "Permite al instituto y al ayuntamiento identificar qué barrios aportan mayor ahorro de emisiones y qué colectivos (alumnos, docentes o vecinos) lideran la movilidad compartida, facilitando la planificación de nuevos carriles bici o paradas de autobús escolar.",
+    "datos": [
+        {
+            "barrio_origen": "Barrio Lleida",
+            "perfil_conductor": "Alumno",
+            "total_viajes_completados": 8,
+            "total_co2_ahorrado_kg": 14.18,
+            "distancia_media_km": 2.25
+        },
+        {
+            "barrio_origen": "Barrio Sevilla",
+            "perfil_conductor": "Alumno",
+            "total_viajes_completados": 6,
+            "total_co2_ahorrado_kg": 10.97,
+            "distancia_media_km": 7.8
+        },
+        {
+            "barrio_origen": "Barrio Córdoba",
+            "perfil_conductor": "Alumno",
+            "total_viajes_completados": 5,
+            "total_co2_ahorrado_kg": 7.77,
+            "distancia_media_km": 6.63
+        },
+        {
+            "barrio_origen": "Barrio Valladolid",
+            "perfil_conductor": "Alumno",
+            "total_viajes_completados": 4,
+            "total_co2_ahorrado_kg": 6.21,
+            "distancia_media_km": 13.93
+        },
+        {
+            "barrio_origen": "Barrio Guipúzcoa",
+            "perfil_conductor": "Alumno",
+            "total_viajes_completados": 3,
+            "total_co2_ahorrado_kg": 5.75,
+            "distancia_media_km": 4.97
+        },
+        {
+            "barrio_origen": "Barrio Valladolid",
+            "perfil_conductor": "Docente",
+            "total_viajes_completados": 3,
+            "total_co2_ahorrado_kg": 5.42,
+            "distancia_media_km": 13.93
+        },
+        {
+            "barrio_origen": "Barrio Sevilla",
+            "perfil_conductor": "Personal PAS",
+            "total_viajes_completados": 3,
+            "total_co2_ahorrado_kg": 5.22,
+            "distancia_media_km": 7.8
+        },
+        {
+            "barrio_origen": "Barrio Vizcaya",
+            "perfil_conductor": "Alumno",
+            "total_viajes_completados": 5,
+            "total_co2_ahorrado_kg": 4.68,
+            "distancia_media_km": 2.07
+        },
+        {
+            "barrio_origen": "Barrio Lleida",
+            "perfil_conductor": "Vecino Colaborador",
+            "total_viajes_completados": 3,
+            "total_co2_ahorrado_kg": 4.44,
+            "distancia_media_km": 2.25
+        },
+        {
+            "barrio_origen": "Barrio Sevilla",
+            "perfil_conductor": "Docente",
+            "total_viajes_completados": 2,
+            "total_co2_ahorrado_kg": 3.97,
+            "distancia_media_km": 6.97
+        }
+    ]
+}
